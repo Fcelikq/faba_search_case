@@ -1,0 +1,25 @@
+# IntelliJ IDEA project files
+.idea/
+*.iml
+out/
+*.ipr
+*.iws
+
+# Maven target folder
+target/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java specific
+*.class
+hs_err_pid*
+replay_pid*
+
+# TestNG reports
+test-output/
+surefire-reports/
